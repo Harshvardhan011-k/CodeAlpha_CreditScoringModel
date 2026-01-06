@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+venv/
+ENV/
+*.png
+!credit_prediction.py
+!app.py
+!requirements.txt
+!README.md
